@@ -26,8 +26,6 @@
 
 [立即购买锦云套餐](https://eoht.net/serve/airport/jinyun)
 
-本页整理锦云(JinYun)机场的推广注册入口、专属 8 折优惠码 `eoht`、普通版与 Pro 套餐价格、不限时流量包、海外中转与三网优化线路、流媒体与 AI 支持及使用规则。价格和服务内容可能调整，实际购买金额以当前结算页为准。
-
 <a id="jinyun-airport-overview"></a>
 
 ## 锦云(JinYun)VPN怎么样？海外中转、三网优化与解锁支持
