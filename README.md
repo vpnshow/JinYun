@@ -12,8 +12,8 @@
 > <a href="https://eoht.net/serve/airport/jinyun" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/jinyun#jinyun-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/jinyun#jinyun-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：体验版 ¥6/月、50GB/月；64GB/月特惠年付 ¥72。
-> - **使用方式**：支持 VLESS 通用订阅；另有 ¥99、100GB 的不限时总流量包，不按月重置。
 > - **专属优惠**：`eoht` 享 8 折，适用的年付套餐按年付标价再打 8 折。
+> - **使用方式**：支持 VLESS 通用订阅；另有 ¥99、100GB 的不限时总流量包，不按月重置。
 >
 
 锦云(JinYun) 采用**海外中转节点与 VLESS 协议**，服务介绍包含**三网优化线路**，面向日常海外网站访问、流媒体观影和 AI 工具使用。月付从 **¥6、50GB/月**起，另有季付、年付特惠、Pro 套餐及不限时流量包，并提供通用订阅。
